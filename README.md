@@ -4,7 +4,7 @@
 
 ---
 
-pdf: https://github.com/sadr0b0t/it-automata-digital-law-rf/releases/download/v1.0-jul2026/it-automata-digital-law-rf-v1.0-jul2026.pdf
+pdf: https://github.com/sadr0b0t/it-automata-digital-law-rf/releases/download/v1.1-jul2026/it-automata-digital-law-rf-v1.1-jul2026.pdf
 
 версии в релизах: https://github.com/sadr0b0t/it-automata-digital-law-rf/releases
 
